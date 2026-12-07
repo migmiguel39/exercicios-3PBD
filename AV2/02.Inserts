@@ -1,0 +1,20 @@
+INSERT INTO Cliente (nome, email, senhacriptografada, cpf) VALUES
+('Ana Souza', 'ana@email.com', 'hash_senha_1', '11122233344'),
+('Carlos Lima', 'carlos@email.com', 'hash_senha_2', '55566677788');
+
+INSERT INTO Quartos (qtdVagas, qtdVagasDisponiveis) VALUES
+(4, 3),
+(6, 6);
+
+INSERT INTO Vaga (Disponibilidade, PeriodoDisponibilidade, PosicaoVaga, TipoCama, idQuartos) VALUES
+('Ocupada', 'Dezembro', 'Janela - Superior', 'Beliche', 1),
+('Livre', 'Dezembro', 'Porta - Inferior', 'Beliche', 1);
+
+INSERT INTO Reserva (idCliente, status, dataHora, Periodo, Diarias) VALUES
+(1, 'Confirmada', '2026-12-10 14:00:00', '10/12 a 15/12', 5);
+
+INSERT INTO ReservaVaga (idReserva, idVaga) VALUES
+(1, 1);
+
+INSERT INTO Pagamento (status, dataHora, valorTotal, idReserva) VALUES
+('Pago', '2026-12-10 14:05:00', 350.00, 1);
